@@ -774,20 +774,11 @@ h2{font-size:clamp(1.55rem,3vw,2.1rem);letter-spacing:-.035em}h2::before{color:#
   <div class="chapter" data-shape="ring"><p>About Me</p><span>Who I am</span></div>
   <section id="about">
     <h2><svg class="ico ico-sec" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6"/></svg>ABOUT</h2>
-    <div class="about-wrap rv">
-      <div class="manifesto">
-        <span class="manifesto-kicker">// ENGINEER MANIFESTO</span>
-        <h3>BUILDING INFRASTRUCTURE THAT <span>SCALES UNDER PRESSURE</span> AND HEALS ITSELF.</h3>
-        <p>I’m <strong>Immanuvel</strong> (22), B.Tech IT (2026 batch) from <strong>Rrase College of Engineering</strong>, training in Cloud &amp; DevOps at <strong>Compunet Connections</strong>.</p>
-        <p>I design multi-AZ AWS VPCs, ALBs, private RDS tiers, and I am building Docker/Jenkins CI/CD pipelines.</p>
-      </div>
-
-      <div class="spec-box">
-        <div class="spec-row"><span class="spec-key">IDENTITY</span><span class="spec-val">Immanuvel S</span></div>
-        <div class="spec-row"><span class="spec-key">EDUCATION</span><span class="spec-val">B.Tech IT (2026)</span></div>
-        <div class="spec-row"><span class="spec-key">TRAINING</span><span class="spec-val am">Compunet Connections</span></div>
-        <div class="spec-row"><span class="spec-key">CERT FOCUS</span><span class="spec-val">AWS SAA-C03</span></div>
-        <div class="spec-row"><span class="spec-key">NEXT HORIZON</span><span class="spec-val em">MLOps &amp; Cloud AI</span></div>
+    <div class="story rv">
+      <div>
+        <ul class="mantra"><li>🚀 Build Once</li><li>⚙️ Automate Everything</li><li>☁️ Deploy Anywhere</li><li>📈 Monitor Everything</li><li>🔐 Security First</li><li>♾️ Continuously Improve</li></ul>
+        <div class="focus"><div><b>Future Focus</b><span>AIOps</span></div><div><b>Cert Focus</b><span>Cloud Certification</span></div></div>
+        <p class="story-go"><a href="#projects">See what I’ve built</a> <a href="resume.pdf" download="Immanuvel-S-Resume.pdf">Download Resume</a></p>
       </div>
     </div>
 
@@ -2156,5 +2147,69 @@ section h2{font-size:clamp(1.15rem,2.2vw,1.5rem)!important}
   });
 })();
 </script>
+<style>
+.fc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}
+.fc{height:128px;background:none;border:0;padding:0;cursor:pointer;perspective:800px;color:#f4f8ff;font:inherit}
+.fc-in{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .6s}
+.fc[aria-pressed=true] .fc-in{transform:rotateY(180deg)}
+.fc-f,.fc-b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px;border-radius:14px;border:1px solid rgba(96,165,250,.4);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fc-f{background:linear-gradient(145deg,#13305f,#0a1730)}
+.fc-b{background:linear-gradient(145deg,#1d4ed8,#0e7490);transform:rotateY(180deg);font-size:.76rem;line-height:1.4;text-align:center}
+.fc svg{width:34px;height:34px;fill:none;stroke:#67e8f9;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fc b{font:700 .85rem 'Syne',sans-serif;text-transform:uppercase}
+.fc-tip{font-size:.72rem!important;opacity:.7}
+@media(prefers-reduced-motion:reduce){.fc-in{transition:none}}
+</style>
+<script>
+document.querySelectorAll('.fc').forEach(function(c){c.onclick=function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true')}});
+</script>
+<style>
+/* phones: tight layout, no empty screens */
+@media(max-width:760px){
+  .chapter{height:0;min-height:0!important;padding:0!important;overflow:hidden;visibility:hidden}
+  section{padding-top:26px!important;padding-bottom:8px!important;padding-left:16px!important;padding-right:16px!important}
+  section:not(#hero){transform:none!important;opacity:1!important}
+  #hero{min-height:0!important;padding-top:104px!important;gap:14px!important}
+  section h2{margin-top:0!important;margin-bottom:14px!important}
+  .proof-strip{padding:12px 16px!important;gap:8px!important;margin:8px auto 0!important}
+  .ring3d{height:110px!important}
+  .about-wrap,.tl,.grid{gap:12px!important}
+  .tl,.arch-showcase{margin-top:14px!important}
+  .arch-shell{grid-template-rows:340px auto!important;min-height:0!important}
+  .arch-canvas-box{min-height:340px!important}
+  footer{padding-top:20px!important;padding-bottom:20px!important;margin-top:8px!important}
+}
+</style>
+<style>
+.who{margin:0 0 14px;padding:4px 0 4px 16px;border-left:3px solid #22d3ee;max-width:640px}
+#about .who p{margin:0;font-size:.9rem!important;line-height:1.6;color:#b7c9e6}
+#about .who .who-hi{font-family:'Syne',system-ui,sans-serif;font-weight:700;line-height:1.35;font-size:clamp(1.2rem,4.6vw,1.8rem)!important;color:#f4f8ff;margin-bottom:8px}
+.who-hi strong{color:#67e8f9}
+</style>
+<style>
+.story{display:block;max-width:640px;margin:0 0 20px}
+.story-ph{width:min(70vw,260px);aspect-ratio:4/5;border-radius:140px 140px 18px 18px;padding:4px;background:linear-gradient(160deg,#22d3ee,#2563eb 60%,transparent)}
+.story-ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 15%;border-radius:136px 136px 15px 15px}
+#about .story p{margin:0 0 10px;font-size:.92rem!important;line-height:1.7;color:#c4d5f0}
+#about .story .story-head{font-family:'Syne',system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,6vw,2.4rem)!important;line-height:1.2;color:#f4f8ff}
+.story strong{color:#67e8f9}
+.story-go a{display:inline-block;margin:4px 16px 0 0;color:#7dd3fc;font-weight:600;text-underline-offset:4px}
+</style>
+<style>
+.mantra{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.mantra li{padding:11px 14px;border-radius:10px;border:1px solid rgba(96,165,250,.28);background:rgba(10,24,48,.85);font-weight:600;font-size:.95rem;color:#e8f1ff}
+@media(min-width:640px){.mantra{grid-template-columns:1fr 1fr}}
+</style>
+<style>
+.focus{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+.focus div{padding:11px 12px;border-radius:10px;border:1px solid rgba(34,211,238,.45);background:linear-gradient(145deg,#10294f,#0a1830)}
+.focus b{display:block;font:600 .68rem 'Fira Code',monospace;color:#67e8f9;margin-bottom:3px}
+.focus span{font-weight:700;font-size:.9rem;color:#f4f8ff}
+/* email address stays on one line like the other contact cards */
+.contact-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))!important}
+.contact-card>div:first-child{white-space:nowrap;min-width:0}
+.contact-card{padding-left:14px!important;padding-right:14px!important;gap:8px}
+@media(max-width:380px){.contact-card{font-size:.76rem}}
+</style>
 </body>
 </html>

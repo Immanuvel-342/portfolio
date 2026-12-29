@@ -1,6 +1,6 @@
 # Hi, I'm Immanuvel S 👋
 
-**Cloud & DevOps learner** · B.Tech IT (2026 batch), Rrase College of Engineering · Ariyalur, Tamil Nadu
+**Cloud & DevOps learner** · B.Tech IT (2026 batch), Rrase College of Engineering ·chennai, Tamil Nadu
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-imman.online-2563eb)](https://imman.online)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-immanuvel--s-0a66c2)](https://www.linkedin.com/in/immanuvel-s-985141326/)
